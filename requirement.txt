@@ -1,0 +1,6 @@
+confluent-kafka==2.15.0
+requests==2.34.2
+sseclient-py==1.9.0
+
+
+# https://github.com/sakthivelooty/wiki_data_analysis
